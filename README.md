@@ -13,7 +13,7 @@
   <a href="https://github.com/blackkcold/open-mem/releases"><img alt="release" src="https://img.shields.io/github/v/release/blackkcold/open-mem?style=flat-square"></a>
   <img alt="verification" src="https://img.shields.io/badge/verification-npm%20run%20verify-blue?style=flat-square">
   <img alt="node" src="https://img.shields.io/badge/node-%E2%89%A520-black?style=flat-square">
-  <img alt="license" src="https://img.shields.io/badge/license-MIT-green?style=flat-square">
+  <img alt="license" src="https://img.shields.io/badge/license-MITNC--1.0-blue?style=flat-square">
 </p>
 
 OpenMem is an OpenCode plugin plus a local web console. It turns session traffic into
@@ -181,4 +181,4 @@ hardware/power-loss faults. See the [hardening ledger](docs/goals/openmem-harden
 for verified boundaries and remaining validation gaps. No live installation is
 part of this work.
 
-MIT licensed.
+[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE). This is a source-available license, not an OSI-approved open-source license. It applies to project-owned material in the current source; earlier grants remain in effect for the versions previously received under them. Third-party materials retain their own terms.

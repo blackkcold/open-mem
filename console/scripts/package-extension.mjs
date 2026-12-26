@@ -38,7 +38,7 @@ await mkdir(distRoot, { recursive: true });
 await rm(stage, { recursive: true, force: true });
 await mkdir(stage, { recursive: true });
 
-const files = ["README.md", "panel", "page", "status", "service"];
+const files = ["README.md", "LICENSE", "panel", "page", "status", "service"];
 for (const name of files) {
   await cp(
     path.join(extensionRoot, name),
