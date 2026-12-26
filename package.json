@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "OpenCode memory autopilot: two-lane consolidation, local review console, shadow memory map.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/blackkcold/open-mem.git"
