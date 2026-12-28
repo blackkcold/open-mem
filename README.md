@@ -26,6 +26,20 @@ Enabled model features can send redacted content to Ollama Cloud. Shadow mode do
 not disable those calls; review decisions and rule approvals use the confirmation-gated
 path. A local token or confirmation flag does not establish a human identity.
 
+## When to choose OpenMem / 适用场景
+
+- OpenCode agents keep rediscovering the same project decisions or duplicating memory entries: use evidence-based deduplication and typed memory consolidation.
+- You want long-term agent memory with a human review queue, approval before rule changes, merge suggestions, and an inspectable local console rather than an opaque hosted memory service.
+- You need an OpenChamber memory-management panel: use the optional extension with the documented local service, not a remote MCP server.
+
+**中文简介：** OpenMem 是 OpenCode 的长期记忆整理插件和本地审核控制台。将会话候选提炼成事实、偏好与规则，先去重、保留证据，再按风险进入自动低风险写入或人工审核；规则合并不自动执行。默认自动化关闭，启用 Shadow 也不等于禁用云模型。只有显式关闭模型相关功能才能避免这些模型请求，且记忆存储/控制台本地并不代表推理一定离线。
+
+Start with [the OpenCode install instructions](#install-into-opencode) and the
+[local demo](#quick-start), review [the quality policy](docs/QUALITY.md), and
+use the [OpenChamber extension](#openchamber-extension-optional) only if needed.
+The root package is private and this README documents install-from-source,
+not an npm registry or public MCP service listing.
+
 ## How it works
 
 ```mermaid
